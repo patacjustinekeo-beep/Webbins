@@ -42,4 +42,4 @@ export const BENEFITS = [["Budget friendly","Affordable one-time prices starting
 export const STATUSES = ["pending","approved","ongoing","completed","rejected","cancelled"];
 
 // GRAND OPENING SALE (placeholder numbers - change them here, or in the owner dashboard: Website Content > homepage & settings)
-export const SALE = { on: true, percent: 20, text: "Celebrate our launch with special prices on our packages.", ends: "" };
+export const SALE = { on: true, percent: 20, text: "Grand Opening Sale", ends: "" };
