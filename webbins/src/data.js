@@ -5,7 +5,7 @@ export const PACKAGES = [
  { id:"business", name:"Business", tag:"Best for small businesses and growing companies", price:499, maint:20, pages:"Up to 10 pages", delivery:"5-10 day delivery",
    short:["Up to 10 pages","Custom design","SEO Optimized","5-10 day delivery"],
    all:["Up to 10 pages","Fully custom design that matches your brand","SEO optimized (meta tags, sitemap, speed tuning)","Services / products showcase with photos","Google Maps and social media integration","Contact and inquiry form","Image optimization for fast loading","Delivered in 5-10 days","Free subdomain hosting setup"], best:"Restaurants, cake shops, clinics, salons and local service businesses." },
- { id:"premium", name:"Premium", tag:"Advanced solution with additional features", price:799, maint:35, pages:"Up to 20 pages", delivery:"10-15 day delivery",
+ { id:"premium", name:"Premium", tag:"Advanced solution with additional features", price:999, maint:35, pages:"Up to 20 pages", delivery:"10-15 day delivery",
    short:["Up to 20 pages","Advanced features","Priority Support","10-15 day delivery"],
    all:["Up to 20 pages","Advanced features: customer login, booking or ordering, admin dashboard","Database setup for customers, orders or bookings","Live chat or messaging feature","Advanced SEO and analytics setup","Priority support via chat","Delivered in 10-15 days","Free subdomain hosting setup, custom domain on request"], best:"Businesses that need accounts, bookings, ordering or a dashboard." },
  { id:"custom", name:"Custom", tag:"Tailored for unique needs and complex projects", price:null, popular:true, delivery:"Flexible timeline",
@@ -40,3 +40,6 @@ export const PROJECTS = [
 ];
 export const BENEFITS = [["Budget friendly","Affordable one-time prices starting at $299, with no hidden fees and no monthly lock-in."],["Fully responsive","Every page is designed to look right on phones, tablets and computers."],["Built to be found","SEO basics are included in every package so customers can find you on search engines."],["Fast and light","Optimized images and clean code keep your site quick, even on slower connections."],["See before you pay","You get a live preview first and pay only after you are satisfied with the result."],["Direct chat with the developer","Share photos and files and ask questions anytime from your dashboard."]];
 export const STATUSES = ["pending","approved","ongoing","completed","rejected","cancelled"];
+
+// GRAND OPENING SALE (placeholder numbers - change them here, or in the owner dashboard: Website Content > homepage & settings)
+export const SALE = { on: true, percent: 20, text: "Celebrate our launch with special prices on our packages.", ends: "" };

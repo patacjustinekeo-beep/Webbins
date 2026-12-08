@@ -14,3 +14,11 @@ Everyone, owner included, can also use **Continue with Google**.
 - Email notifications: install the Firebase extension "Trigger Email from Firestore" (collection `mail`). Without it, notifications are in-app only.
 - Daily backup: see `functions/index.js` (Blaze plan).
 - Re-paste `firestore.rules` after every update.
+
+## How to change package prices
+**Easiest (no code):** log in as owner > Website Content > packages > (press "Import defaults to edit them" once) > Edit the package > change **price** > Save changes. The homepage and Pricing page update right away. Leave price empty for "Custom Quote".
+**In code:** open `src/data.js`, find the package and change `price:`, for example `price:999`. Note: if you already saved packages in Website Content, the saved values win over the code.
+
+## Grand opening sale
+Owner dashboard > Website Content > **homepage & settings** > Grand opening sale: switch it on/off, set the discount percent, the message and an optional end date (shows a countdown).
+Defaults live in `src/data.js` (`SALE`). Sale prices are calculated automatically from each package price.
