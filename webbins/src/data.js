@@ -43,3 +43,10 @@ export const STATUSES = ["pending","approved","ongoing","completed","rejected","
 
 // GRAND OPENING SALE (placeholder numbers - change them here, or in the owner dashboard: Website Content > homepage & settings)
 export const SALE = { on: true, percent: 20, text: "Grand Opening Sale", ends: "" };
+
+// Monthly maintenance ("Monthly care") plans. Prices are placeholders - edit them in the owner dashboard: Website Content > maintenance plans.
+export const PLANS = [
+  { id: "care-basic", name: "Basic Care", price: 10, tag: "Light upkeep for small websites", feats: ["Content and photo updates", "Bug fixes", "Monthly health check"] },
+  { id: "care-standard", name: "Standard Care", price: 20, tag: "Regular care for growing businesses", feats: ["Everything in Basic Care", "Backups", "Speed and SEO check", "Priority replies in chat"] },
+  { id: "care-premium", name: "Premium Care", price: 35, tag: "Full care for sites with accounts and bookings", feats: ["Everything in Standard Care", "Database and login checks", "Fast fixes (priority support)", "Monthly report"] }
+];

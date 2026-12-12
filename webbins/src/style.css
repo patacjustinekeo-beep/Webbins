@@ -357,3 +357,28 @@ input[type=file]::file-selector-button{margin-right:12px;padding:8px 16px;border
 @media(max-width:900px){.dash{grid-template-columns:1fr}}
 
 .slide .c .ci{aspect-ratio:3/2;overflow:hidden;background:#dfeee6}.slide .c .ci img{width:100%;height:100%;aspect-ratio:auto;display:block;object-fit:cover;scale:1.16}.slide .c img{scale:1}.slide .c .ci img{scale:1.16}
+
+/* ===== mobile hero: text stays on the left of the photo ===== */
+@media(max-width:700px){
+  body:not([data-page=dash]) .htxt{position:absolute;left:5%;top:7%;width:62%;padding:0;color:#fff}
+  body:not([data-page=dash]) .htxt h1{font-size:30px;line-height:1.05;color:#fff;text-shadow:0 4px 24px rgba(0,30,20,.65)}
+  body:not([data-page=dash]) .htxt p{font-size:13px;color:#eaf8f0;text-shadow:0 2px 12px rgba(0,30,20,.7);margin:10px 0}
+  body:not([data-page=dash]) .htxt .btn{font-size:12px;padding:.75em 1.25em}body:not([data-page=dash]) .htxt .btn.o{border-color:#fff;color:#fff}body:not([data-page=dash]) .htxt .row{gap:8px}
+  .stage{aspect-ratio:auto;height:570px;border-radius:0 0 22px 22px}.hl{width:58vw;right:-9vw;top:auto;bottom:2%;transform:none}.hsale{top:2.5%;right:3%;width:84px}
+}
+/* ===== maintenance ===== */
+.subc{display:flex;gap:16px;align-items:center;flex-wrap:wrap}.subc .info{flex:1;min-width:210px}.subc .info p{margin:3px 0}.subc .info h3 small{font-weight:500;color:#3e5f52;font-size:12px}
+.dring{position:relative;width:110px;height:110px;flex:none}.dring svg{transform:rotate(-90deg)}.dring b{position:absolute;inset:0;display:grid;place-content:center;text-align:center;font-size:28px;line-height:1}.dring b small{font-size:10.5px;font-weight:600;margin-top:2px}
+.dring.pend{display:grid;place-items:center;border-radius:50%;background:rgba(255,255,255,.55);border:2px dashed rgba(18,181,114,.45)}.dlt.big{font-size:18px;font-weight:800}
+.dash .tag.expiring{background:#fff0c9;color:#8a6200}.dash .tag.expired,.dash .tag.cancelled{background:#fde0dc;color:#9a2b20}.dash .tag.active{background:#dff3e8;color:#0d6b49}
+.pp2{font-size:30px;font-weight:800;margin:6px 0}.pp2 small{font-size:13px;font-weight:500}.dash .pan ul{padding-left:18px;margin:8px 0}.dash .pan li{font-size:13px;margin:3px 0}
+.pc.plan .pp{font-size:42px}
+/* ===== dashboard on phones: collapsible top menu ===== */
+.sidetog{display:none;border:0;background:rgba(255,255,255,.14);color:#fff;font-size:20px;line-height:1;width:40px;height:38px;border-radius:10px;cursor:pointer}
+@media(max-width:900px){
+  .dash{display:block;min-height:100vh}.dash .side{position:sticky;top:0;z-index:60;height:auto;display:flex;flex-wrap:wrap;align-items:center;gap:0;padding:8px 12px;overflow:visible;max-height:none}
+  .dash .side a.brand{display:flex;flex:1;margin:0}.sidetog{display:block}
+  .dash .side a[data-k],.dash .side a#lo2{display:none;width:100%;white-space:normal}.dash .side.open a[data-k],.dash .side.open a#lo2{display:flex}.dash .side.open{max-height:100vh;overflow:auto;padding-bottom:12px}
+  .dash .main{padding:14px 14px 30px}.dash .pan{overflow-x:auto}.stats{grid-template-columns:1fr 1fr!important}.regions{grid-template-columns:1fr}.two{grid-template-columns:1fr!important}.welcome{padding:14px 16px}
+}
+@media(max-width:480px){.stats{grid-template-columns:1fr!important}}

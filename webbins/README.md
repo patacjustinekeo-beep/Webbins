@@ -22,3 +22,8 @@ Everyone, owner included, can also use **Continue with Google**.
 ## Grand opening sale
 Owner dashboard > Website Content > **homepage & settings** > Grand opening sale: switch it on/off, set the discount percent, the message and an optional end date (shows a countdown).
 Defaults live in `src/data.js` (`SALE`). Sale prices are calculated automatically from each package price.
+
+## Maintenance (monthly care)
+- Plans: owner dashboard > Website Content > **maintenance plans** (edit price and what is included). They appear on the Pricing page under "Monthly care".
+- Customers apply from the Pricing page or their dashboard > Maintenance. Owner manages everyone in dashboard > **Maintenance** (approve, edit dates, +1 month, remove). Days left count down automatically.
+- Re-paste `firestore.rules` after this update (new `subscriptions` and `plans` rules).
